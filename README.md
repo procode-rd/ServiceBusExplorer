@@ -1,5 +1,12 @@
 # Service Bus Explorer
 
+(peppial/ServiceBusExplorer fork due to upstream has )
+Changes:
+- Fix exceptions on attempt to enter some specifically formatted paths
+- Added option to decompress payload from gzip/deflate
+
+Origin:
+
 A cross-platform desktop app for browsing and managing Azure Service Bus namespaces, on Windows, macOS and Linux.
 It's a rewrite on .NET 10 and [Avalonia](https://avaloniaui.net/) of the Windows-only
 [Service Bus Explorer](https://github.com/paolosalvatori/ServiceBusExplorer), using the current
